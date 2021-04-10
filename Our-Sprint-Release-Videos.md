@@ -1,6 +1,4 @@
-DaBible-MainHub is where we manage the entire operations of the DaBible Foundation. We operate an open-source organization which means everyone can contribute.
-
-# Weekly Sprints
+The videos below are the summary of our weekly spring meetings.
 
 Our sprint cycle is weekly, and we have two weekly meetings.
 
