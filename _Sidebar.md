@@ -1,1 +1,1 @@
-[Welcome](#)
+[Welcome](https://github.com/DaBible-Foundation/DaBible-MainHub/wiki/Welcome)
