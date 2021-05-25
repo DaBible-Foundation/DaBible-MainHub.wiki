@@ -10,14 +10,14 @@ We currently have two mobile apps, Yoruba Audio Bible, and Pidgin Audio Bible,  
 *Everything starts with an issue*, before you start working on anything, [create an issue  →](https://github.com/DaBible-Foundation/DaBible-MainHub/issues/new).
 
 ### How we communicate?
-We communicate using Slack. To join us on slack, [Submit a Request to Join DaBible Foundation Slack Channel  →](https://github.com/DaBible-Foundation/DaBible-MainHub/issues/new?assignees=sanmiayotunde&labels=documentation&template=join-slack-channel.md&title=Request+to+Join+DaBible+Foundation+Slack+Channel)
+We communicate using Slack. Slack is a great platform for communication. We have tutorials that get you up to speed with [using Slack]. To join us on slack, [Submit a Request to Join DaBible Foundation Slack Channel  →](https://github.com/DaBible-Foundation/DaBible-MainHub/issues/new?assignees=sanmiayotunde&labels=documentation&template=join-slack-channel.md&title=Request+to+Join+DaBible+Foundation+Slack+Channel)
 
 ### Important Links
 - [DaBible Analytics - Mobile App, Website, YouTube  →](https://datastudio.google.com/reporting/0004bec3-6b8e-4f83-98f2-766ef76d8b24)
 - [Official YouTube Channel →](https://www.youtube.com/channel/UC9F5ZayLAcHBoLzF8kVNsBg)
 - [Anchor FM  - used to distribute and links to Spotify, Breaker, Google Podcasts, Pocket Casts, RadioPublic,  →](https://anchor.fm/dabible-foundation)
 - [Spotify](https://open.spotify.com/show/1KBpry6Tp1u2SJXTlLSz1v)
-- [Apple Music]
+- [Apple Podcast](https://podcasts.apple.com/us/podcast/dabible-foundation-bible-catalog/id1566043381)
 <!-- - [Sound cloud →](https://soundcloud.com/admin-dabible) -->
 
 ### Virtual Meeting Dates - every Saturday by 10:00 AM EST
