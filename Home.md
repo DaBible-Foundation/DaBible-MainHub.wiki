@@ -9,8 +9,8 @@ We currently have two mobile apps, Yoruba Audio Bible, and Pidgin Audio Bible,  
 # How we work
 *Everything starts with an issue*, before you start working on anything, [create an issue  →](https://github.com/DaBible-Foundation/DaBible-MainHub/issues/new).
 
-### How we communicate
-Slack - We communicate using SLACK. To join us on slack, [Submit Request to Join DaBible Foundation Slack Channel  →](https://github.com/DaBible-Foundation/DaBible-MainHub/issues/new?assignees=sanmiayotunde&labels=documentation&template=join-slack-channel.md&title=Request+to+Join+DaBible+Foundation+Slack+Channel)
+### How we communicate? Slack!
+We communicate using Slack. To join us on slack, you only have to [Submit Request to Join DaBible Foundation Slack Channel  →](https://github.com/DaBible-Foundation/DaBible-MainHub/issues/new?assignees=sanmiayotunde&labels=documentation&template=join-slack-channel.md&title=Request+to+Join+DaBible+Foundation+Slack+Channel)
 
 ### Important Links
 - [DaBible Analytics - Mobile App, Website, YouTube  →](https://datastudio.google.com/reporting/0004bec3-6b8e-4f83-98f2-766ef76d8b24)
