@@ -9,5 +9,5 @@ Communication is important to every organization, especially in an increasingly 
 
 ## Visit the two steps below for important information.
 
-1. [How to use Slack?](https://slack.com/help/articles/115004071768-What-is-Slack-)
+1. How to use Slack?[Text](https://slack.com/help/articles/115004071768-What-is-Slack-) | [Video](https://youtu.be/m2JuAa6-ors)
 2. [Use thread to organize discussions](https://slack.com/help/articles/115000769927-Use-threads-to-organize-discussions-)
