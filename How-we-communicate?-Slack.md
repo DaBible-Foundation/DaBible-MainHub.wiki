@@ -1,4 +1,4 @@
-Hello new members, welcome to DaBible Foundation Wiki  Guide 
+Hello members, welcome to DaBible Foundation Wiki  Guide 
 
 What is slack? 
 Slack is a messaging app for businesses that connects people together. It is a community built to foster effective communication between workers in a company, business, or organization.  
