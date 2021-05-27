@@ -1,3 +1,5 @@
+> # **Welcome to our HandBook**
+
 Welcome to DaBible Foundation's MainHub where our team members, project managers, developers, designers, analysts, writers, and volunteers, come together here to coordinate, track, and update our work in one place, so projects stay transparent and on schedule.
 
 We run an open-source organization which means, everyone can contribute! Yes, you read it right, *YOU CAN CONTRIBUTE!*.
