@@ -1,6 +1,6 @@
 * [Home](https://github.com/DaBible-Foundation/DaBible-MainHub/wiki/Home)
 * [How we work at DaBible Foundation using GitHub](https://github.com/DaBible-Foundation/DaBible-MainHub/wiki/How-we-work-at-DaBible-Foundation-using-GitHub)
 * [Newcomers checklist](https://github.com/DaBible-Foundation/DaBible-MainHub/wiki/Newcomers-checklist) 
-* [GitHub 101]()
+* [GitHub 101](https://github.com/DaBible-Foundation/DaBible-MainHub/wiki/GitHuB-101)
 * [How we communicate? Slack](https://github.com/DaBible-Foundation/DaBible-MainHub/wiki/How-we-communicate%3F-Slack)
 * [Branding Colors](https://github.com/DaBible-Foundation/DaBible-MainHub/wiki/Branding-Colors)
