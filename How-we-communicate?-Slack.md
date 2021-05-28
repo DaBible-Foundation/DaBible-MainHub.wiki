@@ -7,7 +7,8 @@ Slack is a messaging app for businesses that connects people together. It is a c
 ## Why Slack, Why not Messenger, why not WhatsApp?
 Communication is important to every organization, especially in an increasingly remote world. While communicating with other colleagues, it is important the channels of communication are well organized, easy to find, and easily understood. Slack is one of the few platforms that gives you the ability to manage all communication channels in a company. All departments in a company or organization can use this one platform as their channel for communication. These features are what make Slack a step up from other websites. 
 
+## To finish
 ## Visit the two steps below for important information.
 
-1. How to use Slack? - [Text](https://slack.com/help/articles/115004071768-What-is-Slack-) | [Video](https://youtu.be/m2JuAa6-ors)
+1. How to use Slack? if you wan to find out how to use this app, this short tutorial video should put you on the right path  - [Text](https://slack.com/help/articles/115004071768-What-is-Slack-) | [Video](https://youtu.be/m2JuAa6-ors)
 2. [Use thread to organize discussions](https://slack.com/help/articles/115000769927-Use-threads-to-organize-discussions-)
