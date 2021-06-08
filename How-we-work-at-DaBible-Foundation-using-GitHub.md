@@ -8,13 +8,13 @@ Here, everything starts with creating an issue to suggest a new idea or track a 
 
 
 ## 2.  Create sub Tasks (optional)
-A submitted issue, comment, and pull request can have smaller components called a task. Task are lists—checklists you can use to coordinate and track parts of an issue. Reorder tasks as your priorities change, and check them off as you complete each one.
+A submitted issue, comment, or pull request can have smaller components called a task. Task are lists—checklists you can use to coordinate and track parts of an issue. Reorder tasks as your priorities change, and check them off as you complete each one.
 
 ![image](https://user-images.githubusercontent.com/23180033/110569109-a9ed5180-8119-11eb-8e7f-3eff9f5da144.png)
 
 
 ## 3. Assign Labels (optional)
-Tagging issues and pull requests with labels allows you to quickly search for them later. Filter your issues by [label](https://docs.github.com/articles/applying-labels-to-issues-and-pull-requests/) to find and reference all issues that are part of your project.
+Tagging issues and pull requests with labels allow you to quickly search for them later. Filter your issues by [label](https://docs.github.com/articles/applying-labels-to-issues-and-pull-requests/) to find and reference all issues that are part of your project.
 
 ## Our existing labels
 
@@ -39,7 +39,7 @@ Add a milestone to track a project as part of a larger goal, like a weekly, quar
 
 
 ## See your work take shape with Projects
-Visualize all of your work and prioritize it right alongside your code with projects boards. See what tasks are planned or in-progress, either in a repository or across your organization. 
+Visualize all of your work and prioritize it right alongside your code with project boards. See what tasks are planned or in progress, either in a repository or across your organization. 
 
 - [Visit our Project Boards](https://github.com/DaBible-Foundation/DaBible-MainHub/projects)
 - [Learn about project boards](https://docs.github.com/articles/about-project-boards/)
