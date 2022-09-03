@@ -9,6 +9,9 @@
 | - | - | - | - |
 
 
+![image](https://user-images.githubusercontent.com/23180033/188257041-33c6e0ab-e2fe-48d1-b679-252e63ff6767.png)
+
+
 ## Remember the rule of using colors:
 ![image](https://user-images.githubusercontent.com/23180033/121101512-96599180-c7c1-11eb-8d90-e38ae3189e03.png)
 Primary Color: 60%
